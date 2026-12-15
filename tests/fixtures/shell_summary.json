@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "loot": {
+    "snapshot_date": "2026-12-14",
+    "current": [
+      {
+        "mission_code": "TNK",
+        "mission": "搁浅油轮",
+        "mission_en": "Stranded Tanker",
+        "loot": "精密组件",
+        "loot_en": "Measured Assembly",
+        "category": "装备组",
+        "loot_code": "set_w",
+        "loot_uid": "E03CE5EA67F42E1B0003BC8916E53225",
+        "loot_mitem": "gearbrand_set_w.mgearbrand"
+      },
+      {
+        "mission_code": "VPM",
+        "mission": "观点博物馆",
+        "mission_en": "ViewPoint Museum",
+        "loot": "毒蜥守卫队",
+        "loot_en": "Gila Guard",
+        "category": "品牌套装",
+        "loot_code": "b",
+        "loot_uid": "5D4179F159C3996000003766A8D2AC27",
+        "loot_mitem": "gearbrand_b.mgearbrand"
+      },
+      {
+        "mission_code": "JTC",
+        "mission": "杰佛逊贸易中心",
+        "mission_en": "Jefferson Trade Center",
+        "loot": "哈瑙公司",
+        "loot_en": "Hana-U Corporation",
+        "category": "品牌套装",
+        "loot_code": "q",
+        "loot_uid": "5D4179F159C39B4C000038A1DB6A6AD6",
+        "loot_mitem": "gearbrand_q.mgearbrand"
+      },
+      {
+        "mission_code": "BNK",
+        "mission": "银行总部",
+        "mission_en": "Bank Headquarters",
+        "loot": "贝哲陶夫",
+        "loot_en": "Badger Tuff",
+        "category": "品牌套装",
+        "loot_code": "h",
+        "loot_uid": "5D4179F159C39A34000037E4EC4871E4",
+        "loot_mitem": "gearbrand_h.mgearbrand"
+      },
+      {
+        "mission_code": "DCD",
+        "mission": "DCD 总部",
+        "mission_en": "DCD Headquarters",
+        "loot": "市区前哨",
+        "loot_en": "Urban Lookout",
+        "category": "品牌套装",
+        "loot_code": "g1",
+        "loot_uid": "B00501356852C85B00068AD778D3205A",
+        "loot_mitem": "gearbrand_g1.mgearbrand"
+      }
+    ],
+    "icons": {
+      "5.11 Tactical": "brand17.png",
+      "中国光能工业公司": "brand21.png",
+      "侦察兵 Sp. z o.o.": "brand29.png",
+      "先驱工业": "brand16.png",
+      "军团特攻": "brand30.png",
+      "冷漠": "brand27.png",
+      "哈布斯堡禁卫": "brand7.png",
+      "哈瑙公司": "brand22.png",
+      "天命防御公司": "brand2.png",
+      "女皇国际": "brand19.png",
+      "市区前哨": "brand33.png",
+      "影子军团股份有限公司": "brand1.png",
+      "彼得罗夫防御集团": "brand9.png",
+      "戈兰装备有限公司": "brand13.png",
+      "战队合金": "brand34.png",
+      "捷克出产自律组织": "brand0.png",
+      "李希特与凯萨有限公司": "brand25.png",
+      "村上工业": "brand24.png",
+      "栅状钢铁": "brand28.png",
+      "毒蜥守卫队": "brand14.png",
+      "沃克与哈里斯企业": "brand11.png",
+      "火绳枪军火公司": "brand18.png",
+      "灾祸装备": "brand32.png",
+      "电力": "brand26.png",
+      "皇家工艺": "brand35.png",
+      "索寇罗夫企业": "brand4.png",
+      "耶尔装甲": "brand15.png",
+      "芬里斯集团公司": "brand3.png",
+      "贝哲陶夫": "brand5.png",
+      "贝尔斯通军火": "brand12.png",
+      "道格拉斯与哈定企业": "brand10.png",
+      "闪亮猴子装备": "brand31.png",
+      "阿尔卑斯山峰军事": "brand23.png",
+      "阿尔拉蒂企业": "brand8.png",
+      "雪绒花 GPz": "brand36.png",
+      "霸主军备公司": "brand6.png",
+      "飞龙纺织": "brand20.png",
+      "A、8 两对": "gs/f.png",
+      "“本影”倡议": "gs/o.png",
+      "专注连队": "gs/y.png",
+      "余烬引擎": "gs/b1.png",
+      "倾斜天平": "gs/x.png",
+      "先锋部队": "gs/e.png",
+      "再铸者": "gs/v.png",
+      "固线链接": "gs/c.png",
+      "大师": "gs/u.png",
+      "奥提兹：恢复": "gs/a1.png",
+      "奥提兹：燃烬": "gs/q.png",
+      "庇护": "gs/S.png",
+      "政令进行式": "gs/a.png",
+      "日蚀协定": "gs/k.png",
+      "未来主动权": "gs/i.png",
+      "核心力量": "gs/z.png",
+      "烈焰大炮": "gs/P.png",
+      "猎人怒火": "gs/l.png",
+      "真实爱国者": "gs/b.png",
+      "破碎点": "gs/t.png",
+      "突袭者战斗装备": "gs/j.png",
+      "精密组件": "gs/w.png",
+      "系统毁损": "gs/g.png",
+      "芳心终结者": "gs/n.png",
+      "装配工": "gs/m.png",
+      "谈判者困境": "gs/d.png",
+      "铸造厂堡垒": "gs/h.png",
+      "骑士": "gs/R.png",
+      "冲锋枪": "ui/wt_smg.png",
+      "射手步枪": "ui/wt_marksman.png",
+      "手套": "ui/gs_gloves.png",
+      "手枪": "ui/wt_pistol.png",
+      "护膝": "ui/gs_knees.png",
+      "枪套": "ui/gs_holster.png",
+      "步枪": "ui/wt_sniper.png",
+      "突击步枪": "ui/wt_ar.png",
+      "背包": "ui/gs_backpack.png",
+      "胸甲": "ui/gs_chest.png",
+      "轻机枪": "ui/wt_lmg.png",
+      "霰弹枪": "ui/wt_shotgun.png",
+      "面具": "ui/gs_mask.png",
+      "战地将军": "gs/d1.webp"
+    },
+    "vendor": [
+      [
+        "2026-12-14",
+        "武器箱",
+        "手枪"
+      ],
+      [
+        "2026-12-14",
+        "装备箱",
+        "手套"
+      ],
+      [
+        "2026-12-13",
+        "武器箱",
+        "步枪"
+      ],
+      [
+        "2026-12-13",
+        "装备箱",
+        "面具"
+      ]
+    ],
+    "schematic_catalog": {
+      "Advanced Gear Schematic": {
+        "id": "advanced_gear",
+        "name": {
+          "zh": "高级装备方案",
+          "en": "Advanced Gear Schematic"
+        },
+        "icon": "prototype_layout",
+        "image": ""
+      },
+      "Advanced Weapon Schematic": {
+        "id": "advanced_weapons",
+        "name": {
+          "zh": "高级武器方案",
+          "en": "Advanced Weapon Schematic"
+        },
+        "icon": "schematic_weapon",
+        "image": "data:image/png;base64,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"
+      },
+      "Experimental Group A Schematic": {
+        "id": "experimental_a",
+        "name": {
+          "zh": "实验性 A 组方案",
+          "en": "Experimental Group A Schematic"
+        },
+        "icon": "prototype_layout",
+        "image": ""
+      },
+      "Experimental Group B Schematic": {
+        "id": "experimental_b",
+        "name": {
+          "zh": "实验性 B 组方案",
+          "en": "Experimental Group B Schematic"
+        },
+        "icon": "prototype_layout",
+        "image": ""
+      },
+      "Starter Pack Gear Schematics": {
+        "id": "starter_gear",
+        "name": {
+          "zh": "装备方案入门包",
+          "en": "Starter Pack Gear Schematics"
+        },
+        "icon": "prototype_layout",
+        "image": ""
+      },
+      "Starter Pack Weapon Schematics": {
+        "id": "starter_weapons",
+        "name": {
+          "zh": "武器方案入门包",
+          "en": "Starter Pack Weapon Schematics"
+        },
+        "icon": "schematic_weapon",
+        "image": "data:image/png;base64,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"
+      },
+      "Backpack Talent Schematic": {
+        "id": "talents_gear_backpack",
+        "name": {
+          "zh": "背包天赋方案",
+          "en": "Backpack Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Body Armor Talent Schematic": {
+        "id": "talents_gear_chest",
+        "name": {
+          "zh": "防弹衣天赋方案",
+          "en": "Body Armor Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "General Weapon Talent Schematic": {
+        "id": "talents_weapons_agnostic",
+        "name": {
+          "zh": "通用武器天赋方案",
+          "en": "General Weapon Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Assault Rifle Talent Schematic": {
+        "id": "talents_weapons_assault_rifle",
+        "name": {
+          "zh": "突击步枪天赋方案",
+          "en": "Assault Rifle Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Light Machine Gun Talent Schematic": {
+        "id": "talents_weapons_light_machinegun",
+        "name": {
+          "zh": "轻机枪天赋方案",
+          "en": "Light Machine Gun Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Marksman Rifle Talent Schematic": {
+        "id": "talents_weapons_marksman_rifle",
+        "name": {
+          "zh": "射手步枪天赋方案",
+          "en": "Marksman Rifle Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Pistol Talent Schematic": {
+        "id": "talents_weapons_pistol",
+        "name": {
+          "zh": "手枪天赋方案",
+          "en": "Pistol Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Rifle Talent Schematic": {
+        "id": "talents_weapons_rifle",
+        "name": {
+          "zh": "步枪天赋方案",
+          "en": "Rifle Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Shotgun Talent Schematic": {
+        "id": "talents_weapons_shotgun",
+        "name": {
+          "zh": "霰弹枪天赋方案",
+          "en": "Shotgun Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      },
+      "Submachine Gun Talent Schematic": {
+        "id": "talents_weapons_submachine_gun",
+        "name": {
+          "zh": "冲锋枪天赋方案",
+          "en": "Submachine Gun Talent Schematic"
+        },
+        "icon": "talent_swap",
+        "image": "data:image/png;base64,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"
+      }
+    },
+    "schematic_caches": {
+      "2026-12-14": {
+        "talent": [
+          "Shotgun Talent Schematic",
+          "Body Armor Talent Schematic"
+        ],
+        "attribute": [
+          "Advanced Gear Schematic",
+          "Experimental Group A Schematic"
+        ]
+      },
+      "2026-12-13": {
+        "talent": [
+          "Pistol Talent Schematic",
+          "Body Armor Talent Schematic"
+        ],
+        "attribute": [
+          "Advanced Gear Schematic",
+          "Experimental Group A Schematic"
+        ]
+      }
+    }
+  }
+}

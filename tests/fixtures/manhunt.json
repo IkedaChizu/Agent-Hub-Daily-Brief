@@ -1,0 +1,1411 @@
+{
+ "_meta": {
+  "season": "y8s4",
+  "data_root": "G:/TD2-QA-Monitor/全境解包/Y8S4.1/raw_files",
+  "locale_pack": "G:/TD2-QA-Monitor/全境解包/Y8S4.1/raw_files/hunter/localization/packages",
+  "sources": [
+   "hunter/game system data/juice/projects/projectsscouts.juice",
+   "hunter/game system data/juice/seasonwrapper/seasonwrapper_y8s4.mseasonwrapper",
+   "hunter/game system data/juice/mission/prime target climax data/ptclimax_y8s4_mm15_capitol.mmissionprimetargetclimaxdata",
+   "hunter/game system data/juice/primetargetcampaign/y8s4_prime_target_ptplaylist.mprimetargetcampaignplaylist",
+   "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  ],
+  "zh_ours": [
+   "3F3214CC6AD86964001C386E7BAAC00E",
+   "3F3214CC6AD86964001C386FC5982D0F",
+   "3F3214CC6AD869EC001C38AB1CBA5876",
+   "3F3214CC6ADF7B10003F7CA306F9455C",
+   "3F3214CC6ADF7B52003F7CAC4690C3BE",
+   "3F3214CC6ADF7B5A003F7CB56BAA50AC",
+   "3F3214CC6ADF7B62003F7CBE17597942",
+   "3F3214CC6ADF7B6B003F7CC73B3E4FDF",
+   "3F3214CC6ADF7B72003F7CD0A074C9BE",
+   "3F3214CC6ADF7B7B003F7CD98BBCF819",
+   "3F3214CC6AE0C9FE001D2B08B92FE631",
+   "3F3214CC6AE0CAFE001D2BFC9577750D",
+   "3F3214CC6AE0CB40001D2C0549CB2225",
+   "3F3214CC6AE0CB95001D2C0E7D925212",
+   "3F3214CC6AE0CC03001D2D047C33B3E1",
+   "3F3214CC6AE0CC38001D2DFCE0672240",
+   "3F3214CC6AE0CC63001D2E052AD9B650",
+   "3F3214CC6AE0CCBF001D2EFADD93457C",
+   "3F3214CC6AE0CCF0001D2F03B222443E",
+   "3F3214CC6AE0CD3D001D2FF80A5D915D",
+   "3F3214CC6AE88CA700608839160E8987",
+   "3F3214CC6AE88CD000608842ED70AEA5",
+   "3F3214CC6AE9978F0063EFDA3028FAFE",
+   "3F3214CC6AE9D467009FFEF108755534",
+   "3F3214CC6AE9F4FE007040D731321167",
+   "3F3214CC6AEB197300CE579226622ACA",
+   "3F3214CC6AEB19C700CE5886BE503B27",
+   "3F3214CC6AEC3CEB0043D61A7D547C7C",
+   "3F3214CC6AED81DC001C8C9114283683",
+   "3F3214CC6AF30648001077B504E307A3",
+   "3F3214CC6AF3069D001078A9C5F59B64",
+   "3F3214CC6AF306DA001078B25D621B9F",
+   "3F3214CC6AF30702001078C39D221DDB",
+   "3F3214CC6AF30743001078CCAE2CD554",
+   "3F3214CC6AF3075D001078D559007A03",
+   "3F3214CC6AF30777001078DEB512451C",
+   "3F3214CC6AF3239C0043447FED6EB828",
+   "3F3214CC6AF5B37600667AB0FFB13AFA"
+  ],
+  "zh_missing": [],
+  "truncated": []
+ },
+ "season": {
+  "title": {
+   "zh": "第 8 年第 4 赛季",
+   "en": "Year 8 Season 4"
+  },
+  "name": {
+   "zh": "锋矛覆灭",
+   "en": "Spearfall"
+  },
+  "key": "y8s4",
+  "window": {
+   "start": "2026-11-26 08:00:00",
+   "end": "2027-03-16 07:59:59"
+  }
+ },
+ "events": [
+  {
+   "kind": "generic",
+   "code": "GenericEvent_ProficencyXP",
+   "entry": "GENERIC_EVENT_PROFICIENCY_XP",
+   "name": {
+    "zh": "精通等阶经验值活动",
+    "en": "Proficiency XP Event"
+   },
+   "brief": {
+    "zh": "在精通等阶经验值活动中更快提升精通等阶",
+    "en": "Increase your Proficiency faster during the Proficiency XP Event"
+   },
+   "schedule": {
+    "start": "2026-11-26",
+    "end": "2026-12-01",
+    "days": 5
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  },
+  {
+   "kind": "generic",
+   "code": "GenericEvents_StatsMultiplier_RedlineOverdrive",
+   "entry": "GENERIC_EVENT_REDLINE_OVERDRIVE",
+   "name": {
+    "zh": "红线过载",
+    "en": "Redline Overdrive"
+   },
+   "brief": {
+    "zh": "在活动期间通过以下激活的增益来极致提升自身战斗实力：+50% 暴击伤害+25% 暴击率+25% 暴击率上限+25% 弹匣大小+25% 换弹速度",
+    "en": "Push your combat performance to the edge with the following active bonuses for the duration of the event:+50% Critical Hit Damage+25% Critical Hit Chance+25% Critical Hit Chance Cap+25% Mag Size+25% Reload Speed"
+   },
+   "schedule": {
+    "start": "2026-12-01",
+    "end": "2026-12-08",
+    "days": 7
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  },
+  {
+   "kind": "global",
+   "code": "Global Event Corrosive Shell",
+   "entry": "GLOBAL_EVENT_CORROSIVE_SHELL",
+   "name": {
+    "zh": "腐蚀躯壳",
+    "en": "Corrosive Shell"
+   },
+   "brief": {
+    "zh": "敌方势力装备了防弹化学护盾。利用状态效果将其击破，便可触发毒性反应，并获得腐蚀动量增益！",
+    "en": "The hostile factions have deployed firearm-resistant chemical shells. Break them using Status Effects to trigger a toxic reaction and gain Corrosive Momentum!"
+   },
+   "schedule": {
+    "start": "2026-12-01",
+    "end": "2026-12-08",
+    "days": 7
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  },
+  {
+   "kind": "generic",
+   "code": "GenericEvent_ResourceMultiplier_Countdown_x2",
+   "entry": "GENERIC_EVENT_COUNTDOWN",
+   "name": {
+    "zh": "倒计时涌动",
+    "en": "Countdown Surge"
+   },
+   "brief": {
+    "zh": "活动期间倒计时征调获取翻倍，正是夺取发电厂的大好时机。",
+    "en": "Now is the best time to secure the power plant while earning double Countdown Requisition throughout the event."
+   },
+   "schedule": {
+    "start": "2026-12-08",
+    "end": "2026-12-15",
+    "days": 7
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  },
+  {
+   "kind": "generic",
+   "code": "GenericEvent_ResourceMultiplier_Optimization_Mats_x2",
+   "entry": "GENERIC_EVENT_OPTIMIZATION_SURGE",
+   "name": {
+    "zh": "优化涌动",
+    "en": "Optimization Surge"
+   },
+   "brief": {
+    "zh": "活动期间所有来源的优化材料掉率均会翻倍，正是优化配置的大好时机。",
+    "en": "Now is the best time to fine-tune your build with double Optimization Materials drop quantity from all sources available throughout the event."
+   },
+   "schedule": {
+    "start": "2026-12-15",
+    "end": "2026-12-22",
+    "days": 7
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  },
+  {
+   "kind": "generic",
+   "code": "GenericEvents_ComingSoon_Placeholder",
+   "entry": "GENERIC_EVENT_COMING_SOON",
+   "name": {
+    "zh": "敬请关注！",
+    "en": "Stay tuned!"
+   },
+   "brief": {
+    "zh": "下次更新后便会开启全新活动！",
+    "en": "Upcoming events activate when the next update drops!"
+   },
+   "schedule": {
+    "start": "2026-12-23",
+    "end": "2027-03-16",
+    "days": -1
+   },
+   "source": "hunter/game system data/juice/scheduling/season_wrapper_schedule.mgameschedule"
+  }
+ ],
+ "weeks": [
+  {
+   "no": 1,
+   "project": "Y8S4_Manhunt_Scout_01",
+   "uid": "9327A0E16ABD0452002F9A59B4C010E5",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 1",
+    "en": "Scout 1"
+   },
+   "brief": {
+    "zh": "我们得查清各势力在用什么技术。主动出击，狠狠打击他们，在交手中摸清这项技术到底有什么用。",
+    "en": "We need to find out what technology the factions are using. Get out there, hit them hard and find out what the tech actually does."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-11-26",
+    "end": "2026-12-01",
+    "days": 5
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Hyenas",
+     "after": {
+      "zh": "歼灭西下城区的鬣狗",
+      "en": "Eliminate Hyenas in Downtown West"
+     },
+     "before": {
+      "zh": "鬣狗正在西下城区用这项技术欺压平民。",
+      "en": "The Hyenas are using the tech to terrorize civilians in Downtown West."
+     },
+     "amount": 10,
+     "zones": [
+      {
+       "zh": "西下城区",
+       "en": "Downtown West"
+      }
+     ],
+     "faction": {
+      "zh": "鬣狗",
+      "en": "Hyenas"
+     },
+     "bounty": "",
+     "line": 6676
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Outcasts",
+     "after": {
+      "zh": "歼灭宪政大厅的流亡者",
+      "en": "Eliminate Outcasts in Constitution Hall"
+     },
+     "before": {
+      "zh": "流亡者正在宪政大厅建立据点。",
+      "en": "The Outcasts are setting up shop in Constitution Hall."
+     },
+     "amount": 10,
+     "zones": [
+      {
+       "zh": "宪政大厅",
+       "en": "Constitution Hall"
+      }
+     ],
+     "faction": {
+      "zh": "流亡者",
+      "en": "Outcasts"
+     },
+     "bounty": "",
+     "line": 6685
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill True Sons",
+     "after": {
+      "zh": "歼灭西南区的真实之子",
+      "en": "Eliminate True Sons in Southwest"
+     },
+     "before": {
+      "zh": "西南区的真实之子残部已经得到了这项技术。",
+      "en": "Remnants of the True Sons in Southwest have gotten their hands on the technology."
+     },
+     "amount": 10,
+     "zones": [
+      {
+       "zh": "西南区",
+       "en": "Southwest"
+      }
+     ],
+     "faction": {
+      "zh": "真实之子",
+      "en": "True Sons"
+     },
+     "bounty": "",
+     "line": 6694
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "project": "Y8S4_Manhunt_Scout_02",
+   "uid": "9327A0E16ABD0452002F9A5A53E07304",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 2",
+    "en": "Scout 2"
+   },
+   "brief": {
+    "zh": "尽管首领已死，敌人仍在趁机巩固势力。我们不能坐视不管。",
+    "en": "Even with their leaders dead, our enemies are taking the opportunity to secure their positions. We can't allow that to happen."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-12-01",
+    "end": "2026-12-08",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Capture Control Point",
+     "after": {
+      "zh": "确保西波托马克公园任一控制点的安全",
+      "en": "Secure any Control Point in West Potomac Park"
+     },
+     "before": {
+      "zh": "西波托马克公园至少得留有一处安全的控制点。",
+      "en": "We have to make sure we still have a secure Control Point in West Potomac Park."
+     },
+     "amount": 1,
+     "zones": [
+      {
+       "zh": "西波托马克公园",
+       "en": "West Potomac Park"
+      }
+     ],
+     "faction": null,
+     "bounty": "",
+     "line": 6737
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Resource Convoys",
+     "after": {
+      "zh": "完成资源护送",
+      "en": "Complete Resource Convoys"
+     },
+     "before": {
+      "zh": "各势力对全城资源运输路线的保护更严密了。我们要让他们不得安宁。",
+      "en": "The factions can better protect resource-transport routes throughout the city. We need to make sure they don't feel safe."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 6751
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Outcast Propaganda Broadcast",
+     "after": {
+      "zh": "完成流亡者宣传广播行动",
+      "en": "Complete Outcast Propaganda Broadcast activities"
+     },
+     "before": {
+      "zh": "流亡者正趁机在全城铺天盖地地宣传。",
+      "en": "Outcasts are taking the chance to bombard the city with their propaganda."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": {
+      "zh": "流亡者",
+      "en": "Outcasts"
+     },
+     "bounty": "",
+     "line": 6764
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "project": "Y8S4_Manhunt_Scout_03",
+   "uid": "9327A0E16ABD0452002F9A5BDB2D2CF5",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 3",
+    "en": "Scout 3"
+   },
+   "brief": {
+    "zh": "肯定有人知道内情。我们要收集情报，查出是谁，再追查其下落。",
+    "en": "Someone knows something about what's going on. We need to collect intel on who so we can track them down."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-12-08",
+    "end": "2026-12-15",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Hyenas",
+     "after": {
+      "zh": "击杀鬣狗",
+      "en": "Eliminate Hyenas"
+     },
+     "before": {
+      "zh": "鬣狗越来越无法无天。绝不能让他们干扰我们调查。",
+      "en": "The Hyenas are out of control. We need to make sure they don't disrupt our investigation."
+     },
+     "amount": 20,
+     "zones": [],
+     "faction": {
+      "zh": "鬣狗",
+      "en": "Hyenas"
+     },
+     "bounty": "",
+     "line": 6807
+    },
+    {
+     "kind": "ActivityMission",
+     "label": "DCD Headquarters",
+     "after": {
+      "zh": "以任意难度完成“疾管局总部”",
+      "en": "Complete DCD Headquarters on any difficulty"
+     },
+     "before": {
+      "zh": "进攻疾管局总部，看看能从流亡者那里查到什么。",
+      "en": "Attack the DCD Headquarters and see what you can find out from the Outcasts."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 6815
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Named or Elite True Sons",
+     "after": {
+      "zh": "击杀具名或精英真实之子",
+      "en": "Eliminate named or elite True Sons"
+     },
+     "before": {
+      "zh": "尽管接连受挫，真实之子的首领手里应该还掌握着我们需要的情报。",
+      "en": "Despite their setbacks, True Sons leaders should have the information we need."
+     },
+     "amount": 5,
+     "zones": [],
+     "faction": {
+      "zh": "真实之子",
+      "en": "True Sons"
+     },
+     "bounty": "",
+     "line": 6822
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "project": "Y8S4_Manhunt_Scout_04_HVT1",
+   "uid": "9327A0E16ABD0452002F9A5CC6E184B1",
+   "hvt": "1",
+   "name": {
+    "zh": "高价值目标 1",
+    "en": "High-Value Target 1"
+   },
+   "brief": {
+    "zh": "我们从真实之子那里弄到了有关这项技术的情报，线索可能指向黯牙。情报提到了白色獠牙的副官贡德温，此人知道更多内情。找到他。",
+    "en": "We've managed to secure intel about the technology from the True Sons that potentially points at the Black Tusk. It mentions the White Tusk lieutenant Gundwin. He knows more. Find him."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-12-15",
+    "end": "2026-12-22",
+    "days": 7
+   },
+   "is_hvt": true,
+   "objectives": [
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Elite Black Tusk",
+     "after": {
+      "zh": "歼灭精英黯牙",
+      "en": "Eliminate elite Black Tusk"
+     },
+     "before": {
+      "zh": "先干掉黯牙的高级成员，看看能不能引起贡德温的注意。",
+      "en": "Start by taking out higher ranking Black Tusk, let's see if that can grab Gundwin's attention."
+     },
+     "amount": 5,
+     "zones": [],
+     "faction": {
+      "zh": "黯牙",
+      "en": "Black Tusk"
+     },
+     "bounty": "",
+     "line": 6865
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Warhound Convoys",
+     "after": {
+      "zh": "摧毁西波托马克公园的战争猎犬运输队",
+      "en": "Destroy Warhound Convoys in West Potomac Park."
+     },
+     "before": {
+      "zh": "黯牙的战争猎犬正穿过西波托马克公园。它们的动向或许正是我们需要的线索。",
+      "en": "Black Tusk Warhounds are moving through West Potomac Park. Perhaps their movements are the clues we need."
+     },
+     "amount": 2,
+     "zones": [
+      {
+       "zh": "西波托马克公园",
+       "en": "West Potomac Park"
+      }
+     ],
+     "faction": null,
+     "bounty": "",
+     "line": 6874
+    },
+    {
+     "kind": "ActivityHVTBounty",
+     "label": "Bounty: Makeshift",
+     "after": {
+      "zh": "悬赏任务：贡德温",
+      "en": "Bounty: Gundwin"
+     },
+     "before": {
+      "zh": "在西波托马克公园消灭贡德温。",
+      "en": "Eliminate Gundwin in West Potomac Park."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "bnt_h_y8_s4_leg_boss_nz05_01.mbounty",
+     "line": 6883
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "project": "Y8S4_Manhunt_Scout_05",
+   "uid": "9327A0E16ABD0452002F9A5D7212E3B0",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 5",
+    "en": "Scout 5"
+   },
+   "brief": {
+    "zh": "这么说，技术来源是白牙。在进一步调查的同时，我们也得让平民为接下来的局面做好准备。",
+    "en": "So the technology is being supplied by the White Tusk. While we try to find out more, we also have to prepare our civilian population for what might come."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-12-22",
+    "end": "2026-12-29",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivitySellItem",
+     "label": "Sell Gear to Campus Vendor",
+     "after": {
+      "zh": "向校区商人出售装备",
+      "en": "Sell Gear to the vendor at the Campus"
+     },
+     "before": {
+      "zh": "校区的坎达尔·麦迪逊愿意收下我们用不上的东西。",
+      "en": "Kendal Madison at the Campus has offered to take whatever we can spare off our hands."
+     },
+     "amount": 10,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 6925
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Rescue Operations",
+     "after": {
+      "zh": "执行救援行动",
+      "en": "Perform Rescue Operations"
+     },
+     "before": {
+      "zh": "敌人在绑架我方人员，抢走他们身上的物资。把人救回来。",
+      "en": "Hostiles are kidnapping our people, stealing any supplies they are carrying. Save them."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 6933
+    },
+    {
+     "kind": "DonationControlPointResources",
+     "label": "Donate to Control Points",
+     "after": {
+      "zh": "向控制点捐赠补给",
+      "en": "Donate supplies to Control Points"
+     },
+     "before": {
+      "zh": "确保控制点的平民获得所需的补给。",
+      "en": "Make sure that the civilians at the Control Points get the supplies they need."
+     },
+     "amount": 100,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 6941
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "project": "Y8S4_Manhunt_Scout_06",
+   "uid": "9327A0E16ABD0452002F9A5E223AC6A5",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 6",
+    "en": "Scout 6"
+   },
+   "brief": {
+    "zh": "靠着白牙提供的技术，鬣狗找到了在华盛顿各处制造混乱的新办法。我们要让他们滚回老家。",
+    "en": "Thanks to the tech supplied by the White Tusk, the Hyenas have found new ways to sow chaos throughout Washington. Let's make sure that they scurry back to their holes."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2026-12-29",
+    "end": "2027-01-05",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Capture Control Points Hyenas",
+     "after": {
+      "zh": "从鬣狗处夺取控制点",
+      "en": "Secure Control Points from the Hyenas"
+     },
+     "before": {
+      "zh": "我们有数个控制点落入了鬣狗手中。把它们夺回来。",
+      "en": "Several of our Control Points have fallen to the Hyenas. Take them back."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": {
+      "zh": "鬣狗",
+      "en": "Hyenas"
+     },
+     "bounty": "",
+     "line": 6988
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Named or Elite Hyenas",
+     "after": {
+      "zh": "击杀具名或精英鬣狗",
+      "en": "Eliminate named or elite Hyenas"
+     },
+     "before": {
+      "zh": "鬣狗很难缠。干掉他们的头目。",
+      "en": "The Hyenas are stubborn. Take out their gang leaders."
+     },
+     "amount": 5,
+     "zones": [],
+     "faction": {
+      "zh": "鬣狗",
+      "en": "Hyenas"
+     },
+     "bounty": "",
+     "line": 7003
+    },
+    {
+     "kind": "ActivityMission",
+     "label": "Jefferson Trade Center",
+     "after": {
+      "zh": "以任意难度完成“杰佛逊贸易中心”",
+      "en": "Complete Jefferson Trade Center on any difficulty"
+     },
+     "before": {
+      "zh": "他们据守在杰佛逊广场里面。我们得直击他们的要害，确保他们再也无法恢复。",
+      "en": "They hunkered down in Jefferson's. Let's hit them where it hurts and make sure they don't recover."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7012
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "project": "Y8S4_Manhunt_Scout_07",
+   "uid": "9327A0E16ABD0452002F9A5F90C20C93",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 7",
+    "en": "Scout 7"
+   },
+   "brief": {
+    "zh": "白牙在设法分散我们的兵力。特工，出发吧，尽可能确保城内各处的安全。民众正在受苦。",
+    "en": "The White Tusk are making sure we are spread thin. Agent, get out there and secure as many parts of the city as you can. People are suffering."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2027-01-05",
+    "end": "2027-01-12",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Prevent Public Executions",
+     "after": {
+      "zh": "阻止公开处决",
+      "en": "Prevent Public Executions"
+     },
+     "before": {
+      "zh": "各势力正在当街处决我们的人。不能让这种事继续下去。",
+      "en": "The factions are executing our people in the streets. We can't let that continue."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7053
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Rescue Operations",
+     "after": {
+      "zh": "执行救援行动",
+      "en": "Perform Rescue Operations"
+     },
+     "before": {
+      "zh": "各势力劫持我们的人作人质，企图扰乱我们的阵脚。",
+      "en": "The factions are trying to shake us up by taking our people hostage."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7061
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Sinkhole Control Point",
+     "after": {
+      "zh": "占领“沉洞”控制点",
+      "en": "Capture the Sinkhole Control Point."
+     },
+     "before": {
+      "zh": "敌人正在逼近东区广场的城堡。在“沉洞”拦住他们。",
+      "en": "Our enemies are closing in on the Castle in East Mall. Stop them at the Sinkhole."
+     },
+     "amount": 1,
+     "zones": [
+      {
+       "zh": "东区广场",
+       "en": "East Mall"
+      }
+     ],
+     "faction": null,
+     "bounty": "",
+     "line": 7069
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "project": "Y8S4_Manhunt_Scout_08_HVT2",
+   "uid": "9327A0E16ABD0452002F9A605ACCD636",
+   "hvt": "2",
+   "name": {
+    "zh": "高价值目标 2",
+    "en": "High-Value Target 2"
+   },
+   "brief": {
+    "zh": "我们审讯了一名鬣狗俘虏，得到的线索或许指向白色獠牙的副官——奥迪恩。",
+    "en": "After interrogating a captured Hyena, we have a lead - White Tusk lieutenant Odine."
+   },
+   "requires": "HVT1",
+   "schedule": {
+    "start": "2027-01-12",
+    "end": "2027-01-19",
+    "days": 7
+   },
+   "is_hvt": true,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Living World Activities",
+     "after": {
+      "zh": "完成开放世界中的活动",
+      "en": "Complete Living World activities"
+     },
+     "before": {
+      "zh": "在对付奥迪恩之前，得先把城里的局面稳住。去看看有什么能帮忙的。",
+      "en": "Before going after Odine, we need to secure our streets. Get out there and see what you can do to help."
+     },
+     "amount": 5,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7119
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Black Tusk",
+     "after": {
+      "zh": "歼灭黯牙",
+      "en": "Eliminate Black Tusk"
+     },
+     "before": {
+      "zh": "要找到奥迪恩，我们需要肃清沿途遇到的黯牙。",
+      "en": "To find Odine, we'll go through the Black Tusk, wherever we find them."
+     },
+     "amount": 20,
+     "zones": [],
+     "faction": {
+      "zh": "黯牙",
+      "en": "Black Tusk"
+     },
+     "bounty": "",
+     "line": 7127
+    },
+    {
+     "kind": "ActivityHVTBounty",
+     "label": "Bounty: Odine",
+     "after": {
+      "zh": "悬赏任务：奥迪恩",
+      "en": "Bounty: Odine"
+     },
+     "before": {
+      "zh": "在西南区消灭奥迪恩。",
+      "en": "Eliminate Odine in Southwest."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "bnt_h_y8_s4_leg_boss_nz14_02.mbounty",
+     "line": 7135
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "project": "Y8S4_Manhunt_Scout_09",
+   "uid": "9327A0E16ABD0452002F9A61BF26B1BC",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 9",
+    "en": "Scout 9"
+   },
+   "brief": {
+    "zh": "我们正在逼近白牙在华盛顿的领导层，也就是所谓的“锋矛”。搜寻期间，绝不能让各势力挡我们的路。",
+    "en": "We're closing in on the White Tusk leadership, the so-called Spears, in Washington. We have to make sure the factions don't get in our way while we search for them."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2027-01-19",
+    "end": "2027-01-26",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Propaganda Broadcasts",
+     "after": {
+      "zh": "完成宣传广播行动",
+      "en": "Complete Propaganda Broadcast activities"
+     },
+     "before": {
+      "zh": "各势力正在想尽办法制造恐慌。关停他们的宣传机器。",
+      "en": "The factions are using any scare tactics they can. Shut down their propaganda machines."
+     },
+     "amount": 3,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7187
+    },
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "Territory Control",
+     "after": {
+      "zh": "完成领地控制行动",
+      "en": "Complete Territory Control activities"
+     },
+     "before": {
+      "zh": "守住我们的领地，绝不能让敌人有立足之地。",
+      "en": "Defend our territory, we can't allow anyone to gain a foothold."
+     },
+     "amount": 3,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7195
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Hostiles Federal Triangle",
+     "after": {
+      "zh": "歼灭联邦三角的敌人",
+      "en": "Eliminate hostiles in Federal Triangle"
+     },
+     "before": {
+      "zh": "联邦三角一带的敌人太多了。削减他们的人数。",
+      "en": "Too many hostiles around the Federal Triangle. Cull their numbers."
+     },
+     "amount": 30,
+     "zones": [
+      {
+       "zh": "联邦三角",
+       "en": "Federal Triangle"
+      }
+     ],
+     "faction": null,
+     "bounty": "",
+     "line": 7208
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "project": "Y8S4_Manhunt_Scout_10",
+   "uid": "9327A0E16ABD0452002F9A624BDD4713",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 10",
+    "en": "Scout 10"
+   },
+   "brief": {
+    "zh": "他们大多已像老鼠一样四处逃窜，但真实之子还有人在疯狂反扑。我们必须阻止他们。",
+    "en": "Most of them are scurrying as rats by now, but members of the True Sons are lashing out. We need to stop them."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2027-01-26",
+    "end": "2027-02-02",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityLivingWorldEncounter",
+     "label": "True Sons Activities",
+     "after": {
+      "zh": "完成开放世界中的真实之子活动",
+      "en": "Complete True Sons Living World activities"
+     },
+     "before": {
+      "zh": "真实之子正在全城活动。找到他们，破坏他们的行动。",
+      "en": "The True Sons are moving throughout the city. Find them and disrupt their activities."
+     },
+     "amount": 3,
+     "zones": [],
+     "faction": {
+      "zh": "真实之子",
+      "en": "True Sons"
+     },
+     "bounty": "",
+     "line": 7250
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill True Sons Assault",
+     "after": {
+      "zh": "歼灭真实之子突击兵",
+      "en": "Eliminate True Sons Assault soldiers"
+     },
+     "before": {
+      "zh": "真实之子的突击部队横行已久，我们不能再放任下去。",
+      "en": "We've allowed the True Sons' assault troops to operate undisturbed for too long."
+     },
+     "amount": 10,
+     "zones": [],
+     "faction": {
+      "zh": "真实之子",
+      "en": "True Sons"
+     },
+     "bounty": "",
+     "line": 7259
+    },
+    {
+     "kind": "ActivityMission",
+     "label": "Space Administration HQ",
+     "after": {
+      "zh": "以任意难度完成“航天局总部”",
+      "en": "Complete Space Administration HQ on any difficulty"
+     },
+     "before": {
+      "zh": "真实之子正试图在航天局总部据守。",
+      "en": "The True Sons are trying to hunker down in the Space Administration HQ."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7271
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "project": "Y8S4_Manhunt_Scout_11",
+   "uid": "9327A0E16ABD0452002F9A63CBFB7C6F",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 11",
+    "en": "Scout 11"
+   },
+   "brief": {
+    "zh": "各势力虽然受了重创，但他们正试图在暗区重整旗鼓。我们别无选择，必须进去消灭他们。",
+    "en": "We've hurt the factions, but they are trying to regroup in the Dark Zones. We have no choice - we have to go in and take them out."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2027-02-02",
+    "end": "2027-02-09",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityDarkZoneExtraction",
+     "label": "Dark Zone Extraction",
+     "after": {
+      "zh": "于任意暗区完成回收行动",
+      "en": "Complete Dark Zone extractions in any Dark Zone"
+     },
+     "before": {
+      "zh": "前往暗区，赶在敌人之前尽量收集可用资源。",
+      "en": "Head into the Dark Zone and grab whatever you can before our enemies get their hands on it."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7312
+    },
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Hostiles Dark Zones",
+     "after": {
+      "zh": "在任意暗区消灭敌人",
+      "en": "Eliminate hostiles in any Dark Zone"
+     },
+     "before": {
+      "zh": "他们已经被我们逼得节节败退，却还在暗区四处召集人手。削减他们的人数。",
+      "en": "We got them on the back foot, but they are still gathering everyone they can in the Dark Zones. Thin their numbers."
+     },
+     "amount": 30,
+     "zones": [
+      {
+       "zh": "西暗区",
+       "en": "DZ West"
+      },
+      {
+       "zh": "东暗区",
+       "en": "DZ East"
+      },
+      {
+       "zh": "南暗区",
+       "en": "DZ South"
+      }
+     ],
+     "faction": null,
+     "bounty": "",
+     "line": 7318
+    },
+    {
+     "kind": "ActivityDarkZoneActivity",
+     "label": "Clear Landmarks",
+     "after": {
+      "zh": "肃清任意暗区地标",
+      "en": "Clear landmarks in any Dark Zone"
+     },
+     "before": {
+      "zh": "我们要在暗区建立几处安全据点，方便日后展开行动。",
+      "en": "We need to establish secure locations in the Dark Zones for future operations."
+     },
+     "amount": 3,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7331
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "project": "Y8S4_Manhunt_Scout_12",
+   "uid": "9327A0E16ABD0452002F9A64F7BA7E40",
+   "hvt": "",
+   "name": {
+    "zh": "侦察 12",
+    "en": "Scout 12"
+   },
+   "brief": {
+    "zh": "我们要确保侦察兵能找到“锋矛”的位置。主动进攻黯牙，掩护他们的后方。",
+    "en": "We need to make sure that our scouts manage to find the location of the Spears. Keep their backs clear by taking the fight to the Black Tusk."
+   },
+   "requires": "",
+   "schedule": {
+    "start": "2027-02-09",
+    "end": "2027-02-16",
+    "days": 7
+   },
+   "is_hvt": false,
+   "objectives": [
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Black Tusk Tanks",
+     "after": {
+      "zh": "歼灭黯牙肉盾兵",
+      "en": "Eliminate Black Tusk Tanks"
+     },
+     "before": {
+      "zh": "黯牙的重装部队让民众生不如死。",
+      "en": "The Black Tusk's heavily armored units are making life a living hell for the population."
+     },
+     "amount": 3,
+     "zones": [],
+     "faction": {
+      "zh": "黯牙",
+      "en": "Black Tusk"
+     },
+     "bounty": "",
+     "line": 7373
+    },
+    {
+     "kind": "ActivityMission",
+     "label": "Invaded Missions",
+     "after": {
+      "zh": "完成黯牙入侵任务",
+      "en": "Complete Black Tusk invaded missions"
+     },
+     "before": {
+      "zh": "我们必须击退黯牙的进攻，阻止他们继续推进。解放被他们入侵的地点。",
+      "en": "We have to push back the Black Tusk advance, halting their progress. Liberate locations they've invaded."
+     },
+     "amount": 2,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7385
+    },
+    {
+     "kind": "ActivityMission",
+     "label": "Tidal Basin",
+     "after": {
+      "zh": "以任意难度完成“潮汐之潭”",
+      "en": "Complete Tidal Basin on any difficulty"
+     },
+     "before": {
+      "zh": "进攻潮汐之潭，看看黯牙在据点里藏了什么。",
+      "en": "Attack Tidal Basin and see what the Black Tusk are hiding inside their stronghold."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "",
+     "line": 7394
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "project": "Y8S4_Manhunt_Scout_13_HVT3",
+   "uid": "9327A0E16ABD0452002F9A657D9B9A5A",
+   "hvt": "3",
+   "name": {
+    "zh": "高价值目标 3",
+    "en": "High-Value Target 3"
+   },
+   "brief": {
+    "zh": "关键时刻到了，特工。侦察兵随时都会回报，但白牙的副官罗瑟正在阻挠他们。趁他还没造成更大破坏，把他找出来。",
+    "en": "This is it, Agent. Our scouts should be reporting in any time now. White Tusk lieutenant Rother is halting their progress. Track him down before he can do more damage."
+   },
+   "requires": "HVT2",
+   "schedule": {
+    "start": "2027-02-16",
+    "end": "2027-03-16",
+    "days": -1
+   },
+   "is_hvt": true,
+   "objectives": [
+    {
+     "kind": "ActivityKill",
+     "label": "Kill Black Tusk",
+     "after": {
+      "zh": "歼灭黯牙",
+      "en": "Eliminate Black Tusk"
+     },
+     "before": {
+      "zh": "罗瑟正在向黯牙部队下令。消灭这些部队，打乱他的计划。",
+      "en": "Rother is giving orders to the Black Tusk troops. Trip up his plans by taking them out."
+     },
+     "amount": 15,
+     "zones": [],
+     "faction": {
+      "zh": "黯牙",
+      "en": "Black Tusk"
+     },
+     "bounty": "",
+     "line": 7435
+    },
+    {
+     "kind": "RetaliationComplete",
+     "label": "Black Tusk Retaliation",
+     "after": {
+      "zh": "完成一次黯牙报复行动",
+      "en": "Complete a Black Tusk Retaliation."
+     },
+     "before": {
+      "zh": "我们得搅乱局势，逼罗瑟现身。破坏他们的行动，我敢肯定他们会伺机报复。",
+      "en": "To get Rother out of hiding, we need to stir the pot. Mess up their operation, and I'm sure they'll try to retaliate."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": {
+      "zh": "黯牙",
+      "en": "Black Tusk"
+     },
+     "bounty": "",
+     "line": 7443
+    },
+    {
+     "kind": "ActivityHVTBounty",
+     "label": "Bounty: Placeholder",
+     "after": {
+      "zh": "悬赏任务：罗瑟",
+      "en": "Bounty: Rother."
+     },
+     "before": {
+      "zh": "在东区广场消灭罗瑟。",
+      "en": "Eliminate Rother in the East Mall."
+     },
+     "amount": 1,
+     "zones": [],
+     "faction": null,
+     "bounty": "bnt_h_y8_s4_leg_boss_nz12_03.mbounty",
+     "line": 7451
+    }
+   ]
+  }
+ ],
+ "climax": {
+  "code": "ptclimax_y8s4_mm15_capitol",
+  "title": {
+   "zh": "国会大厦（传奇）",
+   "en": "Capitol Building: Legendary"
+  },
+  "brief": {
+   "zh": "击败高文与帕西瓦尔",
+   "en": "Take Down Gawain and Perceval"
+  },
+  "mission": "MM15_Capitol",
+  "faction": null,
+  "zone": {
+   "zh": "国会山庄",
+   "en": "Capitol Hill"
+  },
+  "difficulty": {
+   "zh": "传奇",
+   "en": "Legendary"
+  },
+  "objectives": [
+   {
+    "zh": "前往国会大厦庭院",
+    "en": "Reach the Capitol grounds"
+   },
+   {
+    "zh": "确保入口安全",
+    "en": "Secure the entrance"
+   },
+   {
+    "zh": "修复迫击炮",
+    "en": "Repair the mortar"
+   },
+   {
+    "zh": "确保国会大厦庭院安全",
+    "en": "Secure the Capitol Grounds"
+   },
+   {
+    "zh": "前往国会大厦露台",
+    "en": "Reach the Capitol Terrace"
+   },
+   {
+    "zh": "停用机枪塔",
+    "en": "Disable the turrets"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "进入国会大厦",
+    "en": "Enter the Capitol building"
+   },
+   {
+    "zh": "前往雕像厅",
+    "en": "Reach the Statuary Hall"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "黑入监控系统",
+    "en": "Hack the surveillance system"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "找到帕西瓦尔",
+    "en": "Find Perceval"
+   },
+   {
+    "zh": "确保走廊安全",
+    "en": "Secure the hallway"
+   },
+   {
+    "zh": "停用机枪塔",
+    "en": "Disable the turret"
+   },
+   {
+    "zh": "追击帕西瓦尔",
+    "en": "Pursue Perceval"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "前往屋顶",
+    "en": "Reach the rooftop"
+   },
+   {
+    "zh": "与帕西瓦尔交锋",
+    "en": "Confront Perceval"
+   },
+   {
+    "zh": "摧毁 XB-56「Ravager」",
+    "en": "Destroy XB-56 \"Ravager\""
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "前往国会大厦广场",
+    "en": "Reach the Capitol Plaza"
+   },
+   {
+    "zh": "进入广场",
+    "en": "Enter the Plaza"
+   },
+   {
+    "zh": "消灭高文",
+    "en": "Eliminate Gawain"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "摧毁 DDP-52 尖背野猪",
+    "en": "Destroy the DDP-52 Razorback"
+   },
+   {
+    "zh": "确保区域安全",
+    "en": "Secure the area"
+   },
+   {
+    "zh": "离开国会大厦",
+    "en": "Exit the building"
+   },
+   {
+    "zh": "摧毁左前方弱点",
+    "en": "Destroy front left weakpoint"
+   },
+   {
+    "zh": "摧毁右前方弱点",
+    "en": "Destroy front right weakpoint"
+   },
+   {
+    "zh": "摧毁前上方弱点",
+    "en": "Destroy front top weakpoint"
+   },
+   {
+    "zh": "摧毁左后方弱点",
+    "en": "Destroy back left weakpoint"
+   },
+   {
+    "zh": "摧毁右后方弱点",
+    "en": "Destroy back right weakpoint"
+   },
+   {
+    "zh": "摧毁后上方弱点",
+    "en": "Destroy back top weakpoint"
+   },
+   {
+    "zh": "黑入尖背野猪能源终端机",
+    "en": "Hack the Razorback power terminal"
+   },
+   {
+    "zh": "黑入尖背野猪能源终端机",
+    "en": "Hack the Razorback power terminal"
+   }
+  ]
+ }
+}

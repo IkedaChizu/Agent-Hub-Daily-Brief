@@ -1,0 +1,1275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440, initial-scale=1">
+<title>今日恶化 · Agent Hub</title>
+<style>
+  :root {
+    --bg: #0b0d0a;
+    --panel: #141811;
+    --panel-2: #181c14;
+    --line: #292e22;
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --text: #ece9df;
+    --muted: #a2a691;
+    --dim: #747966;
+    --accent: #f19a3e;
+    --accent-soft: #f5c284;
+    --olive: #c8d66a;
+    --teal: #57c7bd;
+    --red: #ef7468;
+    --blue: #72a9e3;
+    --purple: #b58bd9;
+    --gold: #e7c45d;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-width: 1440px;
+    background: var(--bg);
+  }
+
+  body {
+    color: var(--text);
+    font-family: "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC",
+      "HarmonyOS Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    width: 1440px;
+    margin: 0 auto;
+    padding: 42px 52px 30px;
+    background-color: #0b0d0a;
+    background-image:
+      radial-gradient(900px 420px at 92% -8%, rgba(241, 154, 62, 0.16), transparent 68%),
+      radial-gradient(760px 420px at -4% 38%, rgba(172, 194, 94, 0.075), transparent 70%),
+      linear-gradient(rgba(255, 255, 255, 0.017) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.017) 1px, transparent 1px);
+    background-size: auto, auto, 38px 38px, 38px 38px;
+  }
+
+  .hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .emblem {
+    width: 56px;
+    height: 56px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #17120a;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    background: linear-gradient(145deg, #ffc66f 0%, #f19a3e 48%, #c76f1f 100%);
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    box-shadow: 0 0 30px rgba(241, 154, 62, 0.2);
+  }
+
+  .eyebrow {
+    color: #d7d5c5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .brand-sub {
+    margin-top: 5px;
+    color: var(--dim);
+    font-size: 12.5px;
+    letter-spacing: 0.08em;
+  }
+
+  .title-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    margin-top: 17px;
+  }
+
+  h1 {
+    margin: 0;
+    color: #f6f2e5;
+    font-size: 72px;
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: 0.025em;
+  }
+
+  .title-en {
+    padding-bottom: 7px;
+    color: var(--accent);
+    font-size: 11.5px;
+    line-height: 1.55;
+    font-weight: 800;
+    letter-spacing: 0.24em;
+  }
+
+  .hero-side {
+    flex: none;
+    padding-bottom: 4px;
+    text-align: right;
+  }
+
+  .date {
+    color: #f2efe4;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+  }
+
+  .weekday {
+    margin-top: 6px;
+    color: #9da18e;
+    font-size: 13.5px;
+    letter-spacing: 0.04em;
+  }
+
+  .source-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 12px;
+    padding: 5px 10px;
+    border: 1px solid rgba(200, 214, 106, 0.24);
+    border-radius: 999px;
+    color: #c9d38a;
+    background: rgba(200, 214, 106, 0.055);
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+  }
+
+  .source-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--olive);
+    box-shadow: 0 0 8px rgba(200, 214, 106, 0.65);
+  }
+
+  .chips {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .chip {
+    min-width: 0;
+    padding: 11px 14px;
+    border: 1px solid var(--line-soft);
+    border-radius: 10px;
+    background: rgba(20, 24, 17, 0.82);
+  }
+
+  .chip span {
+    display: block;
+    color: var(--dim);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+
+  .chip b {
+    display: block;
+    overflow: hidden;
+    margin-top: 5px;
+    color: #dedbcc;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 11px 14px;
+    border: 1px solid rgba(241, 154, 62, 0.35);
+    border-radius: 10px;
+    background: rgba(241, 154, 62, 0.085);
+    color: #ebc9a0;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .alert-icon {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(241, 154, 62, 0.2);
+    color: #ffd19a;
+    font-size: 12px;
+    font-weight: 900;
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 34px 0 15px;
+  }
+
+  .sec-no {
+    width: 42px;
+    height: 42px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(241, 154, 62, 0.4);
+    border-radius: 9px;
+    color: var(--accent);
+    background: rgba(241, 154, 62, 0.065);
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+  }
+
+  .sec-title h2 {
+    margin: 0;
+    color: #f2efe4;
+    font-size: 27px;
+    line-height: 1.15;
+    font-weight: 850;
+    letter-spacing: 0.015em;
+  }
+
+  .sec-title p {
+    margin: 4px 0 0;
+    color: var(--dim);
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+
+  .sec-rule {
+    flex: 1;
+    height: 1px;
+    margin-left: 8px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.13), transparent);
+  }
+
+  .mission-card.loot-brand { --loot-color: #f1a24c; }
+  .mission-card.loot-set { --loot-color: #57c7bd; }
+  .mission-card.loot-weapon { --loot-color: #ef7468; }
+  .mission-card.loot-slot { --loot-color: #72a9e3; }
+  .mission-card.loot-mod { --loot-color: #b58bd9; }
+  .mission-card.loot-exotic { --loot-color: #e7c45d; }
+  .mission-card.loot-other { --loot-color: #9ca187; }
+
+  .ui-icon,
+  .ui-icon-fallback {
+    width: 34px;
+    height: 34px;
+    flex: none;
+    display: inline-block;
+  }
+
+  .ui-icon {
+    background-color: var(--item-color, var(--loot-color, #9ca187));
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+  }
+
+  .ui-icon-fallback {
+    position: relative;
+  }
+
+  .ui-icon-fallback::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 11px;
+    height: 11px;
+    margin: auto;
+    background: var(--item-color, var(--loot-color, #9ca187));
+    transform: rotate(45deg);
+  }
+
+  .mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+    gap: 12px;
+  }
+
+  .mission-card {
+    --loot-color: #8d927d;
+    --item-color: var(--loot-color);
+    position: relative;
+    min-width: 0;
+    padding: 15px 16px 14px 18px;
+    overflow: hidden;
+    border: 1px solid #252b1f;
+    border-radius: 12px;
+    background: linear-gradient(140deg, #191d15 0%, #131711 100%);
+  }
+
+  .mission-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 3px;
+    background: var(--loot-color);
+    opacity: 0.95;
+  }
+
+  .mission-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+
+  .mission-code {
+    color: #8b907b;
+    font-family: "Bahnschrift", "DIN Alternate", "Consolas", monospace;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+  }
+
+  .mission-cat {
+    overflow: hidden;
+    max-width: 112px;
+    padding: 2px 7px;
+    border: 1px solid color-mix(in srgb, var(--loot-color) 36%, transparent);
+    border-radius: 999px;
+    color: var(--loot-color);
+    background: color-mix(in srgb, var(--loot-color) 8%, transparent);
+    font-size: 10px;
+    font-weight: 750;
+    line-height: 1.45;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mission-name {
+    overflow: hidden;
+    color: #f0ede1;
+    font-size: 19px;
+    line-height: 1.32;
+    font-weight: 850;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mission-loot {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    min-height: 34px;
+    overflow: hidden;
+    color: var(--loot-color);
+    font-size: 14.5px;
+    line-height: 1.4;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mission-loot-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .rotation-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1.1fr) minmax(0, 0.75fr);
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .rotation-cell {
+    min-width: 0;
+    padding: 11px 13px;
+    border: 1px solid var(--line-soft);
+    border-radius: 10px;
+    background: rgba(20, 24, 17, 0.78);
+  }
+
+  .rotation-cell span {
+    display: block;
+    color: var(--dim);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+  }
+
+  .rotation-cell b {
+    display: block;
+    overflow: hidden;
+    margin-top: 5px;
+    color: #dfdbca;
+    font-size: 12.5px;
+    font-weight: 750;
+    line-height: 1.45;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .rotation-cell em {
+    margin-left: 6px;
+    color: var(--accent-soft);
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 700;
+  }
+
+  .supply-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 14px;
+    align-items: stretch;
+  }
+
+  .supply-col {
+    min-width: 0;
+    padding: 18px 18px 16px;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    background: rgba(19, 23, 16, 0.72);
+  }
+
+  .supply-head {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+  }
+
+  .supply-head h3 {
+    margin: 0;
+    color: #e7e3d5;
+    font-size: 19px;
+    font-weight: 800;
+  }
+
+  .supply-date {
+    margin-left: auto;
+    color: #7f8471;
+    font-family: "Bahnschrift", "DIN Alternate", "Consolas", monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+
+  .supply-count {
+    margin-left: auto;
+    color: var(--dim);
+    font-size: 11.5px;
+  }
+
+  .crate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(158px, 1fr));
+    gap: 10px;
+  }
+
+  .crate-card {
+    --crate-color: #8d927d;
+    --item-color: var(--crate-color);
+    position: relative;
+    min-width: 0;
+    padding: 14px 15px 13px 17px;
+    overflow: hidden;
+    border: 1px solid #262c20;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #191d15, #141811);
+  }
+
+  .crate-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 3px;
+    background: var(--crate-color);
+  }
+
+  .crate-card.weapon { --crate-color: #ef7468; }
+  .crate-card.gear { --crate-color: #57c7bd; }
+
+  .crate-kind {
+    color: #8b907b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .crate-item {
+    color: #f0ede1;
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 800;
+  }
+
+  .crate-item-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 6px;
+  }
+
+  .crate-item-row .ui-icon,
+  .crate-item-row .ui-icon-fallback {
+    width: 30px;
+    height: 30px;
+  }
+
+  .schematic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .schematic-card {
+    --schematic-color: #b58bd9;
+    --item-color: var(--schematic-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #262c20;
+    border-top: 2px solid var(--schematic-color);
+    border-radius: 9px;
+    background: linear-gradient(135deg, #191d15, #141811);
+  }
+
+  .schematic-card.talent { --schematic-color: #e7c45d; }
+  .schematic-card.attribute { --schematic-color: #b58bd9; }
+
+  .schematic-kind {
+    color: var(--schematic-color);
+    font-size: 10.5px;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+  }
+
+  .schematic-name {
+    margin-top: 7px;
+    color: #eeeade;
+    font-size: 15.5px;
+    line-height: 1.4;
+    font-weight: 750;
+  }
+
+  .schematic-body {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .supply-note {
+    margin: 12px 0 0;
+    color: #7f8471;
+    font-size: 11.5px;
+    line-height: 1.55;
+  }
+
+  .empty {
+    padding: 20px;
+    border: 1px dashed var(--line);
+    border-radius: 12px;
+    color: var(--dim);
+    background: rgba(20, 24, 17, 0.45);
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .event-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .event-col {
+    padding: 18px 18px 16px;
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    background: rgba(19, 23, 16, 0.72);
+  }
+
+  .col-head {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+  }
+
+  .col-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--dim);
+  }
+
+  .col-head h3 {
+    margin: 0;
+    color: #e7e3d5;
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  .col-head .col-count {
+    margin-left: auto;
+    color: var(--dim);
+    font-size: 12px;
+  }
+
+  .event-col.live .col-dot {
+    background: var(--olive);
+    box-shadow: 0 0 9px rgba(200, 214, 106, 0.55);
+  }
+
+  .event-col.soon .col-dot {
+    background: var(--accent);
+    box-shadow: 0 0 9px rgba(241, 154, 62, 0.45);
+  }
+
+  .event-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .event-card {
+    --event-color: #f1a24c;
+    padding: 13px 15px 13px 16px;
+    border: 1px solid #262c20;
+    border-left: 3px solid var(--event-color);
+    border-radius: 10px;
+    background: linear-gradient(135deg, #191d15, #141811);
+  }
+
+  .event-card.global { --event-color: #ef7468; }
+  .event-card.resource { --event-color: #57c7bd; }
+  .event-card.bonus { --event-color: #c9d66a; }
+
+  .event-top {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .event-kind {
+    padding: 2px 7px;
+    border-radius: 999px;
+    color: var(--event-color);
+    background: color-mix(in srgb, var(--event-color) 10%, transparent);
+    font-size: 10.5px;
+    font-weight: 750;
+  }
+
+  .event-count {
+    margin-left: auto;
+    color: #d6b17f;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+
+  .event-name {
+    margin-top: 8px;
+    color: #f1eee2;
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 850;
+  }
+
+  .event-time {
+    margin-top: 3px;
+    color: #808572;
+    font-size: 11.5px;
+  }
+
+  .event-brief {
+    margin: 8px 0 0;
+    color: #aeb19f;
+    font-size: 12.5px;
+    line-height: 1.6;
+    white-space: pre-line;
+  }
+
+  .event-col .empty {
+    margin-top: 4px;
+  }
+
+  .weekly-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+    overflow: hidden;
+    border: 1px solid #2d3325;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #171c13 0%, #121610 100%);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+  }
+
+  .weekly-card.status-active {
+    border-color: rgba(241, 154, 62, 0.5);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(241, 154, 62, 0.12) inset;
+  }
+
+  .weekly-main {
+    min-width: 0;
+    padding: 23px 24px 22px;
+  }
+
+  .weekly-kicker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    color: #8e937e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    height: 21px;
+    padding: 0 7px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 0.08em;
+  }
+
+  .tag.hvt {
+    color: #241808;
+    background: linear-gradient(135deg, #f6c479, #e89a3a);
+  }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    height: 22px;
+    padding: 0 8px;
+    border: 1px solid rgba(145, 151, 126, 0.35);
+    border-radius: 999px;
+    color: #a5aa95;
+    background: rgba(145, 151, 126, 0.08);
+    font-size: 10.5px;
+    font-weight: 750;
+    letter-spacing: 0.02em;
+  }
+
+  .status-badge.status-active {
+    border-color: rgba(200, 214, 106, 0.38);
+    color: #d8e493;
+    background: rgba(200, 214, 106, 0.1);
+  }
+
+  .status-badge.status-upcoming {
+    border-color: rgba(241, 154, 62, 0.35);
+    color: #f4be83;
+    background: rgba(241, 154, 62, 0.09);
+  }
+
+  .status-badge.status-ended {
+    color: #7d8270;
+  }
+
+  .weekly-main h3 {
+    margin: 11px 0 0;
+    color: #f6f2e6;
+    font-size: 31px;
+    line-height: 1.18;
+    font-weight: 900;
+    letter-spacing: 0.01em;
+  }
+
+  .weekly-time {
+    margin-top: 9px;
+    color: #a4a894;
+    font-size: 12.5px;
+  }
+
+  .weekly-count {
+    margin-top: 4px;
+    color: var(--accent-soft);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .weekly-brief {
+    margin: 13px 0 0;
+    color: #b6b9a6;
+    font-size: 13px;
+    line-height: 1.72;
+    white-space: pre-line;
+  }
+
+  .weekly-objectives {
+    min-width: 0;
+    padding: 20px 22px 18px;
+    border-left: 1px solid rgba(255, 255, 255, 0.065);
+    background: rgba(0, 0, 0, 0.14);
+  }
+
+  .obj-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+    color: #c5c9b5;
+    font-size: 11.5px;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+  }
+
+  .obj-head span {
+    color: var(--dim);
+    font-weight: 650;
+  }
+
+  .obj-list {
+    display: grid;
+  }
+
+  .obj-item {
+    display: flex;
+    gap: 11px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.055);
+  }
+
+  .obj-item:last-child {
+    padding-bottom: 2px;
+    border-bottom: 0;
+  }
+
+  .obj-index {
+    width: 24px;
+    height: 24px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+    border: 1px solid rgba(241, 154, 62, 0.26);
+    border-radius: 50%;
+    color: #dfa25e;
+    background: rgba(241, 154, 62, 0.065);
+    font-size: 10px;
+    font-weight: 800;
+  }
+
+  .obj-body {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .obj-title {
+    color: #e8e5d9;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 760;
+  }
+
+  .obj-kind {
+    margin-right: 6px;
+    color: #818773;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .obj-amount {
+    display: inline-block;
+    margin-left: 4px;
+    color: var(--accent-soft);
+    font-size: 11.5px;
+    font-weight: 800;
+  }
+
+  .obj-before {
+    margin-top: 3px;
+    color: #8f947f;
+    font-size: 12px;
+    line-height: 1.58;
+    white-space: pre-line;
+  }
+
+  .obj-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 6px;
+  }
+
+  .obj-chip {
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #9fa48e;
+    background: rgba(255, 255, 255, 0.045);
+    font-size: 10.5px;
+    line-height: 1.4;
+  }
+
+  .objective-empty {
+    padding: 16px 0 4px;
+    color: var(--dim);
+    font-size: 12.5px;
+  }
+
+  .next-note {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 12px 0 0;
+    padding: 10px 14px;
+    border: 1px solid rgba(241, 154, 62, 0.2);
+    border-radius: 10px;
+    color: #9fa38f;
+    background: rgba(241, 154, 62, 0.045);
+    font-size: 12px;
+  }
+
+  .next-note b {
+    color: #f0bd82;
+    font-size: 13px;
+  }
+
+  .next-note .next-time {
+    margin-left: auto;
+    color: #c8a173;
+  }
+
+  .footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 36px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line-soft);
+    color: #6f7462;
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .footer b {
+    color: #989d86;
+    font-weight: 700;
+  }
+
+  .footer .foot-right {
+    flex: none;
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div>
+      <div class="brand">
+        <div class="emblem">AH</div>
+        <div>
+          <div class="eyebrow">Agent Hub · Daily Intel</div>
+          <div class="brand-sub">全境封锁 2 · 特工情报简报</div>
+        </div>
+      </div>
+      <div class="title-row">
+        <h1>今日恶化</h1>
+        <div class="title-en">DAILY<br>BRIEF</div>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="date">{{ date_label }}</div>
+      <div class="weekday">{{ weekday_label }} · {{ time_label }}</div>
+      <div class="source-pill"><span class="source-dot"></span>数据来自 AGENT HUB</div>
+    </div>
+  </header>
+
+  <div class="chips">
+    <div class="chip">
+      <span>下次轮换</span>
+      <b>{{ reset_label }} · {{ reset_countdown }}</b>
+    </div>
+    <div class="chip">
+      <span>本次轮换</span>
+      <b>{{ rotation_label }}</b>
+    </div>
+    <div class="chip">
+      <span>本周猎捕</span>
+      <b>{{ week_chip }}</b>
+    </div>
+  </div>
+
+  {% for warning in warnings %}
+  <div class="alert">
+    <span class="alert-icon">!</span>
+    <span>{{ warning }}</span>
+  </div>
+  {% endfor %}
+
+  <div class="sec-head">
+    <div class="sec-no">01</div>
+    <div class="sec-title">
+      <h2>当前恶化副本掉落</h2>
+      <p>共 {{ escalation_count }} 个恶化副本 · 本次轮换 {{ snapshot_label }}</p>
+    </div>
+    <div class="sec-rule"></div>
+  </div>
+
+  {% if escalation_items %}
+  <div class="mission-grid">
+    {% for item in escalation_items %}
+    <div class="mission-card {{ item.accent }}">
+      <div class="mission-top">
+        <span class="mission-code">{{ item.code }}</span>
+        <span class="mission-cat">{{ item.category }}</span>
+      </div>
+      <div class="mission-name">{{ item.mission }}</div>
+      <div class="mission-loot">
+        {% if item.icon_data_uri %}
+        <span class="ui-icon" style="--icon: url('{{ item.icon_data_uri }}');"></span>
+        {% else %}
+        <span class="ui-icon-fallback"></span>
+        {% endif %}
+        <span class="mission-loot-name">{{ item.loot }}</span>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty">暂未读取到当前恶化副本掉落。</div>
+  {% endif %}
+
+  <div class="sec-head">
+    <div class="sec-no">02</div>
+    <div class="sec-title">
+      <h2>每日轮换物资</h2>
+      <p>征用商人补给箱与原型示意图 · 每日 16:00 轮换</p>
+    </div>
+    <div class="sec-rule"></div>
+  </div>
+
+  <div class="rotation-bar">
+    <div class="rotation-cell">
+      <span>本次轮换</span>
+      <b>{{ rotation_label }}</b>
+    </div>
+    <div class="rotation-cell">
+      <span>下次轮换</span>
+      <b>{{ rotation_end_label }}<em>{{ reset_countdown }}</em></b>
+    </div>
+    <div class="rotation-cell">
+      <span>物资数据日期</span>
+      <b>{{ snapshot_date }}</b>
+    </div>
+  </div>
+
+  <div class="supply-grid">
+    <div class="supply-col">
+      <div class="supply-head">
+        <h3>征用商人补给箱</h3>
+        <span class="supply-count">{{ vendor_count }} 个</span>
+      </div>
+      {% if vendor_crates %}
+      <div class="crate-grid">
+        {% for crate in vendor_crates %}
+        <div class="crate-card {{ crate.kind_key }}">
+          <div class="crate-kind">{{ crate.kind }}</div>
+          <div class="crate-item-row">
+            {% if crate.icon_data_uri %}
+            <span class="ui-icon" style="--icon: url('{{ crate.icon_data_uri }}');"></span>
+            {% else %}
+            <span class="ui-icon-fallback"></span>
+            {% endif %}
+            <div class="crate-item">{{ crate.item }}</div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty">暂未读取到补给箱数据。</div>
+      {% endif %}
+    </div>
+    <div class="supply-col">
+      <div class="supply-head">
+        <h3>原型示意图</h3>
+        <span class="supply-date">{{ snapshot_date }}</span>
+      </div>
+      {% if schematic_items %}
+      <div class="schematic-grid">
+        {% for schematic in schematic_items %}
+        <div class="schematic-card {{ schematic.kind_key }}">
+          {% if schematic.icon_data_uri %}
+          <span class="ui-icon" style="--icon: url('{{ schematic.icon_data_uri }}');"></span>
+          {% else %}
+          <span class="ui-icon-fallback"></span>
+          {% endif %}
+          <div class="schematic-body">
+            <div class="schematic-kind">{{ schematic.group_label }}</div>
+            <div class="schematic-name">{{ schematic.name }}</div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty">暂未读取到原型示意图数据。</div>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="sec-head">
+    <div class="sec-no">03</div>
+    <div class="sec-title">
+      <h2>活动日程</h2>
+      <p>正在进行的活动与即将开始的活动</p>
+    </div>
+    <div class="sec-rule"></div>
+  </div>
+
+  <div class="event-cols">
+    <div class="event-col live">
+      <div class="col-head">
+        <span class="col-dot"></span>
+        <h3>正在进行</h3>
+        <span class="col-count">{{ active_events|length }} 场</span>
+      </div>
+      <div class="event-list">
+        {% for event in active_events %}
+        <div class="event-card {{ event.kind_key }}">
+          <div class="event-top">
+            <span class="event-kind">{{ event.kind_label }}</span>
+            <span class="event-count">{{ event.countdown_label }}</span>
+          </div>
+          <div class="event-name">{{ event.name }}</div>
+          <div class="event-time">{{ event.schedule_label }}</div>
+          {% if event.brief %}<p class="event-brief">{{ event.brief }}</p>{% endif %}
+        </div>
+        {% else %}
+        <div class="empty">当前没有正在进行的活动。</div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="event-col soon">
+      <div class="col-head">
+        <span class="col-dot"></span>
+        <h3>即将开始</h3>
+        <span class="col-count">{{ upcoming_events|length }} 场</span>
+      </div>
+      <div class="event-list">
+        {% for event in upcoming_events %}
+        <div class="event-card {{ event.kind_key }}">
+          <div class="event-top">
+            <span class="event-kind">{{ event.kind_label }}</span>
+            <span class="event-count">{{ event.countdown_label }}</span>
+          </div>
+          <div class="event-name">{{ event.name }}</div>
+          <div class="event-time">{{ event.schedule_label }}</div>
+          {% if event.brief %}<p class="event-brief">{{ event.brief }}</p>{% endif %}
+        </div>
+        {% else %}
+        <div class="empty">近期没有即将开始的活动。</div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-head">
+    <div class="sec-no">04</div>
+    <div class="sec-title">
+      <h2>本周猎捕</h2>
+      <p>每周二 16:00 切换阶段 · 当前赛季猎捕进度</p>
+    </div>
+    <div class="sec-rule"></div>
+  </div>
+
+  {% if week %}
+  <div class="weekly-card status-{{ week.status_key }}">
+    <div class="weekly-main">
+      <div class="weekly-kicker">
+        {% if week.is_hvt %}<span class="tag hvt">HVT</span>{% endif %}
+        <span>阶段 {{ week.no_label }} / {{ week.type_label }}</span>
+        <span class="status-badge status-{{ week.status_key }}">{{ week.status_label }}</span>
+      </div>
+      <h3>{{ week.name }}</h3>
+      <div class="weekly-time">{{ week.schedule_label }}</div>
+      <div class="weekly-count">{{ week.countdown_label }}</div>
+      {% if week.brief %}<p class="weekly-brief">{{ week.brief }}</p>{% endif %}
+    </div>
+    <div class="weekly-objectives">
+      <div class="obj-head">阶段目标 <span>{{ week.objectives|length }} 项</span></div>
+      {% if week.objectives %}
+      <div class="obj-list">
+        {% for obj in week.objectives %}
+        <div class="obj-item">
+          <div class="obj-index">{{ loop.index }}</div>
+          <div class="obj-body">
+            <div class="obj-title">
+              <span class="obj-kind">{{ obj.kind_label }}</span>{{ obj.title }}{% if obj.amount_label %}<span class="obj-amount">{{ obj.amount_label }}</span>{% endif %}
+            </div>
+            {% if obj.before %}<div class="obj-before">{{ obj.before }}</div>{% endif %}
+            {% if obj.has_meta %}
+            <div class="obj-meta">
+              {% if obj.zone_label %}<span class="obj-chip">区域 · {{ obj.zone_label }}</span>{% endif %}
+              {% if obj.faction_label %}<span class="obj-chip">阵营 · {{ obj.faction_label }}</span>{% endif %}
+            </div>
+            {% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="objective-empty">当前阶段暂无目标数据。</div>
+      {% endif %}
+    </div>
+  </div>
+  {% if next_week %}
+  <div class="next-note">
+    <span>下一阶段</span>
+    <b>{{ next_week.name }}</b>
+    <span>{{ next_week.start_label }} 开放</span>
+    <span class="next-time">{{ next_week.countdown_label }}</span>
+  </div>
+  {% endif %}
+  {% else %}
+  <div class="empty">暂无可用的猎捕阶段数据。</div>
+  {% endif %}
+
+  <footer class="footer">
+    <div>
+      <b>数据来源：{{ source_label }} 公开接口</b> · 本插件为非官方粉丝工具，与 Ubisoft 无关<br>
+      物资数据快照 {{ snapshot_date }} · 采集时间 {{ observed_label }}<br>
+      补给箱与原型示意图数据由 Agent Hub 整理自 ProtoTrack<br>
+      游戏数据以官方服务器为准；本图由 AstrBot 自动生成。
+    </div>
+    <div class="foot-right">
+      生成时间 {{ generated_at }}<br>
+      Agent Hub Fans Tracker
+    </div>
+  </footer>
+</div>
+</body>
+</html>

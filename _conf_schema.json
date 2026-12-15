@@ -1,0 +1,112 @@
+{
+  "api_base_url": {
+    "type": "string",
+    "description": "Agent Hub 站点地址",
+    "hint": "默认使用 https://agenthub.fans。站点迁移或使用镜像时可修改。",
+    "default": "https://agenthub.fans"
+  },
+  "request_timeout": {
+    "type": "int",
+    "description": "数据请求超时（秒）",
+    "hint": "请求每日汇总、轮换或猎捕 JSON 的最长等待时间。",
+    "default": 15,
+    "slider": {
+      "min": 3,
+      "max": 120,
+      "step": 1
+    }
+  },
+  "cache_ttl": {
+    "type": "int",
+    "description": "数据缓存时间（秒）",
+    "hint": "同一时间多个指令复用公开数据，避免频繁请求。设为 0 可禁用新鲜缓存；失败时仍会回退到最近一次成功数据。",
+    "default": 60,
+    "slider": {
+      "min": 0,
+      "max": 600,
+      "step": 10
+    }
+  },
+  "image_format": {
+    "type": "string",
+    "description": "图片格式",
+    "default": "jpeg",
+    "options": [
+      "jpeg",
+      "png"
+    ],
+    "labels": [
+      "JPEG（体积小）",
+      "PNG（更清晰）"
+    ]
+  },
+  "image_quality": {
+    "type": "int",
+    "description": "JPEG 图片质量",
+    "hint": "仅对 JPEG 生效；PNG 格式会忽略此项。",
+    "default": 88,
+    "slider": {
+      "min": 40,
+      "max": 100,
+      "step": 1
+    }
+  },
+  "render_timeout": {
+    "type": "int",
+    "description": "文转图超时（秒）",
+    "hint": "超过此时间仍未生成图片则放弃本次渲染。",
+    "default": 90,
+    "slider": {
+      "min": 10,
+      "max": 300,
+      "step": 5
+    }
+  },
+  "render_scale": {
+    "type": "string",
+    "description": "渲染清晰度",
+    "hint": "清晰度越高，生成越慢、图片越大。通常建议 normal 或 high。",
+    "default": "normal",
+    "options": [
+      "normal",
+      "high",
+      "ultra"
+    ],
+    "labels": [
+      "标准（1.0x）",
+      "高清（1.3x）",
+      "超清（1.8x）"
+    ]
+  },
+  "auto_push_enabled": {
+    "type": "bool",
+    "description": "启用每日恶化自动推送",
+    "hint": "开启后会在 auto_push_times 指定的时间向 auto_push_targets 中的群聊/私聊发送图片。管理员可在目标会话中发送「绑定恶化推送」自动开启。",
+    "default": false
+  },
+  "auto_push_times": {
+    "type": "list",
+    "description": "自动推送时间（北京时间）",
+    "hint": "格式 HH:MM，可添加多个时间。默认 16:05，在每日轮换后推送。",
+    "default": [
+      "16:05"
+    ]
+  },
+  "auto_push_targets": {
+    "type": "list",
+    "description": "自动推送目标（unified_msg_origin）",
+    "hint": "由管理员在目标群聊/私聊中发送「绑定恶化推送」添加，也可手动填写 platform:message_type:session_id。",
+    "default": []
+  },
+  "auto_push_grace_minutes": {
+    "type": "int",
+    "description": "错过后补发窗口（分钟）",
+    "hint": "定时点之后仍然允许补发的时间窗口。AstrBot 重启或短暂离线后，只要还在窗口内就会补发一次。",
+    "default": 10,
+    "slider": {
+      "min": 1,
+      "max": 60,
+      "step": 1
+    }
+  }
+}
